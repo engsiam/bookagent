@@ -1,0 +1,3 @@
+import './globals.css';import type{Metadata} from 'next';
+export const metadata:Metadata={title:'BookAgent — AI Booking Agent for Real Businesses',description:'Customer message বুঝে booking নেয়, owner-কে summary দেয়। Missed message = lost order — BookAgent সেটাই বন্ধ করে। By Md. Shohrab Hossain, INFINISOFT TECHNOLOGY.'};
+export default function RootLayout({children}:{children:React.ReactNode}){return(<html lang="bn"><body>{children}<footer>BookAgent v1.0.0 · Md. Shohrab Hossain · <a href="https://infinisoftech.com">INFINISOFT TECHNOLOGY</a> · <a href="https://www.linkedin.com/in/md-shohrab-hossain-dev">LinkedIn</a> · <a href="https://github.com/engsiam">GitHub</a> · © 2026</footer></body></html>)}
